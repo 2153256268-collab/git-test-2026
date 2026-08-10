@@ -1,0 +1,9 @@
+
+
+分支操作
+    git branch ——查看所有分支
+    git branch 分支名 ——新建分支
+    git checkout -b 分支名 ——新建并切换分支
+    git checkout 分支名 ——切换分支
+    git branch -d 分支名 ——删除本地分支
+
